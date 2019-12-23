@@ -21,3 +21,6 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 [Competition Field](https://github.com/Shadow149/Erebus/wiki/Competition-Field)  
   
 [Rules](https://github.com/Shadow149/Erebus/wiki/Rules)
+
+## Future plans
+[Roadmap](https://github.com/Shadow149/Erebus/wiki/Roadmap)
