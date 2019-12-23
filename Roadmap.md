@@ -3,7 +3,12 @@ Features documented here are plans or ideas that are intended to be included in 
 
 ## Core
 * Different human types - children (smaller, more points) possibly more
-* Activities - a wide variety of tasks that the robot can accomplish to obtain points for example: depositing objects in their designated zones, swapping items and more
+* Activities - a wide variety of tasks that the robot can accomplish to obtain points for example:
+     * Deposit items at their specific drop off point
+     * Activate a device to open a door
+     * Swap two objects locations
+     * Put out a fire / contain a leak (gas or water)
+     * Drop off hazardous materials at a designated zone (humans cannot be brought into hazardous zone)
 * Points overhaul - points correspond to number of humans saved, tasks will save more lives but are more difficult to do
 * Robot specifically designed for the simulation, a robot of our own design
 ## Later
