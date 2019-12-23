@@ -5,6 +5,7 @@ Features documented here are plans or ideas that are intended to be included in 
 * Different human types - children (smaller, more points) possibly more
 * Activities - a wide variety of tasks that the robot can accomplish to obtain points for example: depositing objects in their designated zones, swapping items and more
 * Points overhaul - points correspond to number of humans saved, tasks will save more lives but are more difficult to do
+* Robot specifically designed for the simulation, a robot of our own design
 ## Later
 * Human professions - humans located in certain areas (e.g. lab) worth more, more difficult to access
 * Damaged map - walls and parts of the map may be damaged leaving strange shaped holes in walls and rubble around to be a further obstacle for the robots to navigate
@@ -13,3 +14,4 @@ Features documented here are plans or ideas that are intended to be included in 
 * Super objects - some implementation of an object worth more points because something had to be done to get it
 ## Future
 * Cooperative mode - an alternatively generated map and points system designed to have both robots working together, some points can be achived alone but most of the points are for activities that will require both robots. Each robot will be programmed by an individual team so communication while developing and between the robots during the game will be vital.
+* Customizable robots - teams being able to create their own robots (within specifications) to allow them to customize their strategy further
