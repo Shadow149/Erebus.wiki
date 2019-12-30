@@ -11,7 +11,7 @@ Erebus is a rescue simulation competition environment designed for semi-experien
  
 [Simulation environment](https://github.com/Shadow149/Erebus/wiki/Simulation-environment)  
 
-[Robot Interface](https://github.com/Shadow149/Erebus/wiki/Robot-interface)
+[Robot Details](https://github.com/Shadow149/Erebus/wiki/Robot-details)
 
 ## Controllers
 [Programming a controller](https://github.com/Shadow149/Erebus/wiki/Programming-a-controller)  
