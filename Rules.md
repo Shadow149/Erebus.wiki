@@ -16,3 +16,15 @@ This is a list of the rules for the current version of the simulation. These are
 ## The Other Robot
 * The other robot is also trying to save people in the same building
 * As both robots are working towards the same goal intentionally obstructing or in any way impeding the other robot is not allowed
+
+
+
+
+***
+
+# Future Rules
+These are ideas for rules or rules relating to features that are not yet implemented.
+
+* There are different types of human some are worth more points e.g. children, who are smaller
+* Completing activities allows a robot to score a larger number of points due to a large number of people saved by it, these actions are significantly harder than picking up a human
+* Some obstacles can be pushed or moved by a robot
