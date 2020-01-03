@@ -67,4 +67,4 @@ rightWheel.setPosition(float("inf"))
 
 For more examples and full documentation, visit https://cyberbotics.com/doc/guide/cpp-java-python and https://cyberbotics.com/doc/guide/
 
-For an example programmed specifically for the Erebus simulation, run ```.\player_controllers\examplePlayerController.py```
+For an example programmed specifically for the Erebus simulation, run ```.\player_controllers\ExamplePlayerControllerWithoutAbstraction.py```
