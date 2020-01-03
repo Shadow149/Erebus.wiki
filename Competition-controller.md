@@ -10,4 +10,4 @@ Pressing run will start the simulation and the game will being, scores will be c
   
   
   
-<p align="center"><img src="https://github.com/Shadow149/Erebus/blob/master/images/Erebus%20game%20controller.JPG" width="400"></p>
+<p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Orion/images/Erebus%20game%20controller.JPG" width="400"></p>
