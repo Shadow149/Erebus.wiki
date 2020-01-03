@@ -11,3 +11,6 @@ Humans the player must save to gain points.<br/>
 
 <img src="https://github.com/Shadow149/Erebus/blob/Orion/images/base.JPG" width="50">
 Bases the players robot start in and will gain points for bringing humans to.<br/>
+
+<img src="https://github.com/Shadow149/Erebus/blob/Orion/images/obstacle.JPG" width="50">
+Obstacles the players must avoid, these are randomly generated every time the game is run.<br/>
