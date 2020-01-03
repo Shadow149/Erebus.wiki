@@ -8,6 +8,12 @@ Pressing run will start the simulation and the game will being, scores will be c
 * Pause -- Pauses the simulation and competition, everything stops.
 * Reset -- Restarts the simulation and competition, controllers can be reloaded for a new game.  
   
-  
-  
+<p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Orion/images/Erebus%20game%20controller%20standby.JPG" width="400"></p>
+
+## Others
+* Countdown -- Displays time left for the simulation/game.
+* Human loaded indicator -- Shows whether the robot has a human loaded or not.  
+<img src="https://github.com/Shadow149/Erebus/blob/Orion/images/human-indicator-off.JPG" width="35">Human not loaded  
+<img src="https://github.com/Shadow149/Erebus/blob/Orion/images/human-indicator-on.JPG" width="35">Human loaded
+
 <p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Orion/images/Erebus%20game%20controller.JPG" width="400"></p>
