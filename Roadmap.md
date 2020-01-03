@@ -11,6 +11,7 @@ Features documented here are plans or ideas that are intended to be included in 
      * Drop off hazardous materials at a designated zone (humans cannot be brought into hazardous zone)
 * Points overhaul - points correspond to number of humans saved, tasks will save more lives but are more difficult to do
 * Robot specifically designed for the simulation, a robot of our own design
+     * We intent to use distance sensors, camera and GPS in our robot's design
 ## Later
 * Human professions - humans located in certain areas (e.g. lab) worth more, more difficult to access
 * Damaged map - walls and parts of the map may be damaged leaving strange shaped holes in walls and rubble around to be a further obstacle for the robots to navigate
