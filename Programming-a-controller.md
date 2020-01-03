@@ -2,6 +2,8 @@
 ## Basics
 Controllers, at the time of this being written, can only be coded in python, however can be written in C, C++, Java and ROS.
 
+An API has been written to allow for simpler programming of the robot, the wiki page can be found [here](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer) but it is recommended that you read this quick guide before looking at the API, so you understand how webots controllers work.
+
 In python, an example controller for the robots in the simulation looks like the following:
 ```python
 from controller import *
