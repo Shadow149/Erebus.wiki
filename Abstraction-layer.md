@@ -1,6 +1,7 @@
 # API reference
 _Please note that the abstraction layer is a WIP and is subject to change_  
-The abstraction layer is an API which can be used to help beginners to programming a webots controller to code with simple functions.
+The abstraction layer is an API which can be used to help beginners to programming a webots controller to code with simple functions.  
+An example of code written with the API can be seen at ```.\player_controllers\ExamplePlayerControllerWithAbstraction.py```
 ## Contents
 * [move_forward()](#move_forward)
 * [set_wheels()](#set_wheels)
