@@ -1,5 +1,5 @@
 # Competition Field
-The competition field consists of a rectangular area, which represents a building, split into several different rooms by walls and connected by doors. Within this space three of the rooms which are on the outside of the building contain bases representing access points into the building; the two robots start in one of these each (not the same one). Within the rooms there are a number of humans for the robots to collect and return to the bases as well as obstacles that must be navigated or avoided.
+The competition field consists of a rectangular area, which represents a building, split into several different rooms by walls and connected by doors. Within this space, three of the rooms which are on the outside of the building contain bases representing access points into the building; the two robots start in one of these each (not the same one). Within the rooms, there are a number of humans for the robots to collect and return to the bases as well as obstacles that must be navigated or avoided.
 
 ## Random Generation
 How the rooms are structured as well as the doors and the bases is randomly generated.
@@ -10,12 +10,12 @@ Three random leaf rooms which are on one of the outside walls are selected. Thes
 
 Two of the bases will then be selected as a starting point for the two robots.
 
-A random set of obstacles will then be added to the world (of random size) allongside a number of humans. These are not given initial positions but rather are placed into the field when the game is loaded. This means that every time a competition is run the humans and obstacles will be in different locations.
+A random set of obstacles will then be added to the world (of random size) alongside a number of humans. These are not given initial positions but rather are placed into the field when the game is loaded. This means that every time a competition is run the humans and obstacles will be in different locations.
 
 ## Random Placement
-Humans and obstacles are placed as the simulation begins not by the field generator.
+Humans obstacles and activities are placed as the simulation begins not by the field generator.
 
-As the humans and obstacles are placed randomly, care has to be taken to ensure they are not inside each other or any of the walls.
+As the humans, obstacles and activities are placed randomly, care has to be taken to ensure they are not inside each other or any of the walls.
 
 Hence when each object is added a position is generated for it then a series of checks take place for each of the walls, bases and previously placed objects. If it is found that the item being placed will intersect with something the generated position is rejected and the process repeats until a valid place is found.
 
