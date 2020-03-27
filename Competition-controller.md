@@ -15,5 +15,8 @@ Pressing run will start the simulation and the game will being, scores will be c
 * Human loaded indicator -- Shows whether the robot has a human loaded or not.  
 <img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/human-indicator-off.JPG" width="35">Human not loaded  
 <img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/human-indicator-on.JPG" width="35">Human loaded
+* Activity loaded indicator -- Shows whether the robot has an acitivty loaded or not.  
+<img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/activity-indicator-off.JPG" width="35">Activity not loaded  
+<img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/activity-indicator-on.JPG" width="35">Activity loaded (Colour represents the colour of the picked up activity)
 
 <p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/Erebus%20game%20controller.JPG" width="400"></p>
