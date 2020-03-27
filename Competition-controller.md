@@ -11,6 +11,7 @@ Pressing run will start the simulation and the game will being, scores will be c
 <p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/Erebus%20game%20controller%20standby.JPG" width="400"></p>
 
 ## Others
+* History -- Displays a history of what the robot has done around the map.
 * Countdown -- Displays time left for the simulation/game.
 * Human loaded indicator -- Shows whether the robot has a human loaded or not.  
 <img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/human-indicator-off.JPG" width="35">Human not loaded  
