@@ -4,7 +4,7 @@ Features documented here are plans or ideas that are intended to be included in 
 ## Core
 * Different human types - children (smaller, more points) possibly more
 * Activities - a wide variety of tasks that the robot can accomplish to obtain points for example:
-     * Deposit items at their specific drop off point
+     * Deposit items at their specific drop off point &#x2611;
      * Activate a device to open a door
      * Swap two objects locations
      * Put out a fire / contain a leak (gas or water)
