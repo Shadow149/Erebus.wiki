@@ -16,4 +16,4 @@ Pressing run will start the simulation and the game will being, scores will be c
 <img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/human-indicator-off.JPG" width="35">Human not loaded  
 <img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/human-indicator-on.JPG" width="35">Human loaded
 
-<p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Auradocs//images/Erebus%20game%20controller.JPG" width="400"></p>
+<p align="center"><img src="https://github.com/Shadow149/Erebus/blob/Aura/docs/images/Erebus%20game%20controller.JPG" width="400"></p>
