@@ -26,7 +26,7 @@ while (robot.step(timestep) != -1):
 
 ```
 In this example, the robot's sensor 'so4' is read for an infinitely long amount of time, until the simulation is stopped, and assigned to variable ``val``.  
-For more details of the sensor names, go to the Robot details page.  
+For more details of the sensor names, go to the [Robot details](https://github.com/Shadow149/Erebus/wiki/Robot-details) page.  
 
 ## Movement
 
