@@ -1,5 +1,4 @@
 # Simple controller tutorial
-**WIP**  
 In this tutorial, I will be going through how to program a controller using the abstraction layer we've made. I will be re-creating the controller found in the repository at `/player_controllers/ExamplePlayerControllerWithAbstraction.py`
 
 ## Simple movement and avoidance
