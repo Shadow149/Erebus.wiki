@@ -67,4 +67,56 @@ From this diagram, we can dedicate index 0,1 and 2 to the robot's 'left' sensors
 while myRobot.step(timeStep) != -1:
     if sensors[3].getValue() > 400 or sensors[4].getValue() > 400 :
         set_wheels(myRobot, -0.5 * robotMaxSpeed, -1 * robotMaxSpeed)
+    else:
+        move_forward(myRobot, robotMaxSpeed)  
 ```
+Here, we check that both sensors 3 and 4 values are greater than 400, this being our distance threshold of how close we want our robot to be to a wall before the robot turns.  
+We'll set the wheels to some factor of the max speed, so `-0.5 * robotMaxSpeed, -1 * robotMaxSpeed` will make the robot move backwards, turning slightly to the left.  
+Lets do the same for the rest of the sensors.  
+```python
+while myRobot.step(timeStep) != -1:
+        
+    if sensors[3].getValue() > 400 or sensors[4].getValue() > 400 :
+        #front sensors
+        set_wheels(myRobot, -0.5 * robotMaxSpeed, -1 * robotMaxSpeed)
+    elif sensors[0].getValue() > 900 or sensors[1].getValue() > 900 or sensors[2].getValue() > 900 :
+        #left sensors
+        set_wheels(myRobot, 0.6 * robotMaxSpeed, -0.2 * robotMaxSpeed)
+    elif sensors[5].getValue() > 900 or sensors[6].getValue() > 900 or sensors[7].getValue() > 900:
+        #right sensors
+        set_wheels(myRobot, -0.2 * robotMaxSpeed, 0.6 * robotMaxSpeed)
+    else:
+        #move forward
+        move_forward(myRobot, robotMaxSpeed)   
+
+```
+And that's it! The basic movement of your robot has been created. Next, we'll look into how to we can pick up humans to gain some points! Here is the final code:  
+```python
+from abstractionLayer import *
+from controller import Robot
+
+myRobot = Robot()
+robotMaxSpeed = 10
+
+timeStep = 32
+
+#get distance sensors
+sensors = get_distance_sensors(myRobot, timeStep)
+
+while myRobot.step(timeStep) != -1:
+        
+    if sensors[3].getValue() > 400 or sensors[4].getValue() > 400 :
+        #front sensors
+        set_wheels(myRobot, -0.5 * robotMaxSpeed, -1 * robotMaxSpeed)
+    elif sensors[0].getValue() > 900 or sensors[1].getValue() > 900 or sensors[2].getValue() > 900 :
+        #left sensors
+        set_wheels(myRobot, 0.6 * robotMaxSpeed, -0.2 * robotMaxSpeed)
+    elif sensors[5].getValue() > 900 or sensors[6].getValue() > 900 or sensors[7].getValue() > 900:
+        #right sensors
+        set_wheels(myRobot, -0.2 * robotMaxSpeed, 0.6 * robotMaxSpeed)
+    else:
+        #move forward
+        move_forward(myRobot, robotMaxSpeed)   
+```
+## Human pickup mechanics
+The best way to go about picking up human would be to use the camera to find and move towards them.
