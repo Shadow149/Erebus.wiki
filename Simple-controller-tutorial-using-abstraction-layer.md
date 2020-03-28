@@ -90,7 +90,8 @@ while myRobot.step(timeStep) != -1:
         move_forward(myRobot, robotMaxSpeed)   
 
 ```
-And that's it! The basic movement of your robot has been created. Next, we'll look into how to we can pick up humans to gain some points! Here is the final code:  
+And that's it! The basic movement of your robot has been created. Next, we'll look into how to we can pick up humans to gain some points!
+### Here is the final code:  
 ```python
 from abstractionLayer import *
 from controller import Robot
@@ -119,4 +120,151 @@ while myRobot.step(timeStep) != -1:
         move_forward(myRobot, robotMaxSpeed)   
 ```
 ## Human pickup mechanics
-The best way to go about picking up human would be to use the camera to find and move towards them.
+We need to wait next to a human for 2 seconds completely still to pick up a human. We'll use the camera so the robot knows where a human is.  
+First, let's get the camera sensor in a similar way we did with the distance sensors outside and before of the while loop.  
+```python
+#get camera node
+camera = get_camera(myRobot)
+
+collecting = False
+startTime = 99999999999
+```
+We'll also add some extra variables but I'll explain them a little bit more when we need them.
+Underneath that code we'll create a function to use when the robot is picking up the human.
+```python
+def collectingHuman(message: str):
+    set_wheels(myRobot, 0, 0)
+    print(message)
+```
+This will make sure the robot is stopped and we'll also print out a message into the console when this is happening.  
+Now we need to modify the code within the while loop to make sure we can find the human.
+```python
+while myRobot.step(timeStep) != -1:
+    
+    objects = camera.getRecognitionObjects()
+    
+    #---------------------------------------------------
+    #WALL DETECTION CODE FROM PREVIOUS PART OF TUTORIAL
+    #---------------------------------------------------    
+    
+    #for all found objects detected
+    for item in objects:
+        #if item is color of human
+        if item.get_colors() == [0,0,0]:
+            #get relative object position from robot
+            position = item.get_position()
+            
+            #if objects within 0.5 meters
+            if abs(position[0]) < 0.5 and abs(position[2]) < 0.5:
+                #get start time for action
+                startTime = myRobot.getTime()
+                collecting = True 
+```
+Here, we set the variable `objects = camera.getRecognitionObjects()` to get a list of all detectable objects found by the camera.  
+We'll iterate through all these elements in the list and check if the detection colour of the object is the same as humans, which is `[0,0,0]`.  
+If it is, we'll get the humans position (x and z components, y isn't needed as the map is a level plain) and check if it's within half a meter away from the robot. Within this distance, the robot can pick up the human.  
+Here we can set the `startTime = myRobot.getTime()` so we know the exact time we were able to pick up the human, so we can time 2 seconds for pick up.  
+Now, this code doesn't do anything for the moment, so we need to add some if statements so the robot will stop what it's doing while it's collecting the human.
+```python
+while myRobot.step(timeStep) != -1:
+    
+    objects = camera.getRecognitionObjects()
+    
+    if not collecting:
+        if sensors[4].getValue() > 400 or sensors[5].getValue() > 400 :
+            #left sensors
+            set_wheels(myRobot, -0.5 * robotMaxSpeed, -1 * robotMaxSpeed)
+        elif sensors[0].getValue() > 900 or sensors[1].getValue() > 900 or sensors[2].getValue() > 900 :
+            #left sensors
+            set_wheels(myRobot, 0.6 * robotMaxSpeed, -0.2 * robotMaxSpeed)
+        elif sensors[5].getValue() > 900 or sensors[6].getValue() > 900 or sensors[7].getValue() > 900:
+            #right sensors
+            set_wheels(myRobot, -0.2 * robotMaxSpeed, 0.6 * robotMaxSpeed)
+        else:
+            #move forward
+            move_forward(myRobot, robotMaxSpeed)   
+            
+        
+        #for all found objects detected
+        for item in objects:
+            #if item is color of human
+            if item.get_colors() == [0,0,0]:
+                #get relative object position from robot
+                position = item.get_position()
+                
+                #if objects within 0.5 meters
+                if abs(position[0]) < 0.5 and abs(position[2]) < 0.5:
+                    #get start time for action
+                    startTime = myRobot.getTime()
+                    collecting = True 
+    
+    else:
+        if action(myRobot, startTime, 3, collectingHuman, "collecting..."):
+            collecting = False
+```
+We'll wrap all the detection code in an if statement testing if we aren't collecting. If we are, we can time how long we wait.
+```python
+if action(myRobot, startTime, 3, collectingHuman, "collecting..."):
+    collecting = False
+```
+Here, we use the abstraction layer function `action` to time 3 second to stop and collect the human (3 seconds to account for the robot having to slow down to 0 velocity for pick up). We'll pass in the `startTime` so we can time 3 seconds, and pass in the function `collectingHuman` we created to be called while the robot is waiting for 3 seconds. We pass in `"collecting..."` as this is then passed into our `collectingHuman` function to print out the message!  
+We are now done! The robot moves around the map avoiding walls, and if it comes into contact with a human, it will wait and pick it up.  
+What is left to do is to deposit the human for even more points. We could look into activity collection and how we could make the robot move towards a human or activity if it sees one.  
+### Final code:  
+```python
+from abstractionLayer import *
+from controller import Robot
+
+myRobot = Robot()
+robotMaxSpeed = 10
+
+timeStep = 32
+
+#get distance sensors
+sensors = get_distance_sensors(myRobot, timeStep)
+#get camera node
+camera = get_camera(myRobot)
+
+collecting = False
+startTime = 99999999999
+
+def collectingHuman(message: str):
+    set_wheels(myRobot, 0, 0)
+    print(message)
+
+while myRobot.step(timeStep) != -1:
+    
+    objects = camera.getRecognitionObjects()
+    
+    if sensors[4].getValue() > 400 or sensors[5].getValue() > 400 :
+        #left sensors
+        set_wheels(myRobot, -0.5 * robotMaxSpeed, -1 * robotMaxSpeed)
+    elif sensors[0].getValue() > 900 or sensors[1].getValue() > 900 or sensors[2].getValue() > 900 :
+        #left sensors
+        set_wheels(myRobot, 0.6 * robotMaxSpeed, -0.2 * robotMaxSpeed)
+    elif sensors[5].getValue() > 900 or sensors[6].getValue() > 900 or sensors[7].getValue() > 900:
+        #right sensors
+        set_wheels(myRobot, -0.2 * robotMaxSpeed, 0.6 * robotMaxSpeed)
+    else:
+        #move forward
+        move_forward(myRobot, robotMaxSpeed)   
+        
+    
+    #for all found objects detected
+    for item in objects:
+        #if item is color of human
+        if item.get_colors() == [0,0,0]:
+            #get relative object position from robot
+            position = item.get_position()
+            
+            #if objects within 0.5 meters
+            if abs(position[0]) < 0.5 and abs(position[2]) < 0.5:
+                #get start time for action
+                startTime = myRobot.getTime()
+                collecting = True 
+    
+    else:
+        if action(myRobot, startTime, 3, collectingHuman, "collecting..."):
+            collecting = False
+
+```
