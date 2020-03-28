@@ -64,10 +64,9 @@ rightWheel = robot.getMotor('right wheel')
 leftWheel.setPosition(float("inf"))
 rightWheel.setPosition(float("inf"))
 ```
-## Extra info
-
+## Tutorials
 For a tutorial running through how to create a very simple controller using the abstraction layer, visit [here](https://github.com/Shadow149/Erebus/wiki/Simple-controller-tutorial-using-abstraction-layer)
-
+## Extra info
 For more examples and full documentation, visit https://cyberbotics.com/doc/guide/cpp-java-python and https://cyberbotics.com/doc/guide/
 
 For an advanced example programmed specifically for the Erebus simulation, run ```.\player_controllers\ExamplePlayerControllerWithoutAbstraction.py```
