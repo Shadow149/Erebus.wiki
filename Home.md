@@ -21,6 +21,8 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 [Abstraction layer (API)](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer)  
 
 ## Game rules
+[Map Generator](https://github.com/Shadow149/Erebus/wiki/Map-Generation) 
+
 [Competition Field](https://github.com/Shadow149/Erebus/wiki/Competition-Field)  
   
 [Rules](https://github.com/Shadow149/Erebus/wiki/Rules)
