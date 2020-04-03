@@ -8,6 +8,9 @@ Erebus is a rescue simulation competition environment designed for semi-experien
    
 [Abstraction layer (API)](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer)  
 
+## Challenge Week 1
+Two worlds will be uploaded to the releases on the repo soon. Upload your scores to the discord if you would like.
+
 ## Interface
 [Competition controller](https://github.com/Shadow149/Erebus/wiki/Competition-controller)  
  
