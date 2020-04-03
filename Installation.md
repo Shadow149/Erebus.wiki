@@ -17,3 +17,6 @@ Erebus simulation uses webots as a basis for running the simulation.
  * Nvidia 512MB or AMD OpenGL 512MB
 
 _Taken from Webots [System Requirements](https://cyberbotics.com/doc/guide/system-requirements)_
+
+## Word of warning:
+If you delete any entities/elements within Webots or run any of the new worlds in Webots 2019b, Webots is known to either crash or not run the simulation. Please either download Erebus if you have deleted anything by accident or reopen the world without saving changes and make sure you're running Webots 2020a.
