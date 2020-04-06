@@ -4,7 +4,7 @@ Erebus simulation uses webots as a basis for running the simulation.
 * Python 2.7 or 3.7 (64 bit)
 * Webots robot simulator
 ## Full installation
-1. Install python 2.7, 3.7 (and 3.8 if installing on macOS or linux) 64 bit from the official [website](https://www.python.org/downloads/). Check out this great [installation guide](https://realpython.com/installing-python/) if you need some help!
+1. Install python 2.7, 3.7 (and 3.8 if installing on macOS or linux) 64 bit from the official [website](https://www.python.org/downloads/). Check out this great [installation guide](https://realpython.com/installing-python/) if you need some help! Please make your python installation is referenced in your PATH.
 2. Install the latest Webots version (2020a) from their official [website](https://cyberbotics.com/#download). [Official Webots Installation guide](https://cyberbotics.com/doc/guide/installation-procedure)
 3. Download and extract the latest Erebus [Release Build](https://github.com/Shadow149/Erebus/releases/tag/v0.1.1-alpha). 
 3. Run the world.wbt file from `\game\worlds\world.wbt`, opening it in Webots.
