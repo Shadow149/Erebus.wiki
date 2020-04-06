@@ -198,15 +198,15 @@ while myRobot.step(timeStep) != -1:
                     collecting = True 
     
     else:
-        if action(myRobot, startTime, 3, collectingHuman, "collecting..."):
+        if action(myRobot, startTime, 4, collectingHuman, "collecting..."):
             collecting = False
 ```
 We'll wrap all the detection code in an if statement testing if we aren't collecting. If we are, we can time how long we wait.
 ```python
-if action(myRobot, startTime, 3, collectingHuman, "collecting..."):
+if action(myRobot, startTime, 4, collectingHuman, "collecting..."):
     collecting = False
 ```
-Here, we use the abstraction layer function `action` to time 3 second to stop and collect the human (3 seconds to account for the robot having to slow down to 0 velocity for pick up). We'll pass in the `startTime` so we can time 3 seconds, and pass in the function `collectingHuman` we created to be called while the robot is waiting for 3 seconds. We pass in `"collecting..."` as this is then passed into our `collectingHuman` function to print out the message!  
+Here, we use the abstraction layer function `action` to time 4 second to stop and collect the human (4 seconds to account for the robot having to slow down to 0 velocity for pick up). We'll pass in the `startTime` so we can time 3 seconds, and pass in the function `collectingHuman` we created to be called while the robot is waiting for 3 seconds. We pass in `"collecting..."` as this is then passed into our `collectingHuman` function to print out the message!  
 We are now done! The robot moves around the map avoiding walls, and if it comes into contact with a human, it will wait and pick it up.  
 What is left to do is to deposit the human for even more points. We could look into activity collection and how we could make the robot move towards a human or activity if it sees one.  
 ### Final code:  
@@ -263,7 +263,7 @@ while myRobot.step(timeStep) != -1:
                 collecting = True 
     
     else:
-        if action(myRobot, startTime, 3, collectingHuman, "collecting..."):
+        if action(myRobot, startTime, 4, collectingHuman, "collecting..."):
             collecting = False
 
 ```
