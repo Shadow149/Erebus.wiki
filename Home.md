@@ -9,7 +9,10 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 [Abstraction layer (API)](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer) 
 
 ### Online Webinars and Q&A Meetings 
-There will a series of 5 to 6 Videos starting May 23 to June 23rd. Each will be followed an online Q&A Meetings.  [Please go here](https://www.srbots.com/webots.html) to get detailed schedule and topics.  
+There will be a series of 6 to 7 Videos starting on May 23. Each will be followed an online Q&A Meetings. 
+[May 23rd Video.](https://youtu.be/fst9adyfAEY)
+[May 23rd Q&A  Live Meeting](https://stormingrobots.zoom.us/j/97880054398)
+[Please go here](https://www.srbots.com/webots.html) to get detailed schedule and topics.  
 
 
 ## Challenge Week 1
