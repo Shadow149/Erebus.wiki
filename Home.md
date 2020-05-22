@@ -11,6 +11,7 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 ### Online Webinars and Q&A Meetings 
 There will a series of 5 to 6 Videos starting May 23 to June 23rd. Each will be followed an online Q&A Meetings.  [Please go here](https://www.srbots.com/webots.html) to get detailed schedule and topics.  
 
+
 ## Challenge Week 1
 Two worlds are up for [testing](https://github.com/Shadow149/Erebus/releases/tag/v0.1.1-alpha-w1) as part of Challenge Week 1. Upload your scores to the discord if you would like.
 
