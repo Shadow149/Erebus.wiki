@@ -10,9 +10,9 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 
 ### Online Webinars and Q&A Meetings 
 There will be a series of 6 to 7 Videos starting on May 23. Each will be followed an online Q&A Meetings. 
-[May 23rd Video.](https://youtu.be/fst9adyfAEY)
-[May 23rd Q&A  Live Meeting](https://stormingrobots.zoom.us/j/97880054398)
-[Please go here](https://www.srbots.com/webots.html) to get detailed schedule and topics.  
+* [May 23rd Video.](https://youtu.be/fst9adyfAEY)
+* [May 23rd Q&A  Live Meeting](https://stormingrobots.zoom.us/j/97880054398)
+* [Please go here](https://www.srbots.com/webots.html) to get detailed schedule and topics.  
 
 
 ## Challenge Week 1
