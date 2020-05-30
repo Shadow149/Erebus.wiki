@@ -10,7 +10,7 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 
 ### Online Webinars and Q&A Meetings 
 There will be a series of 6 to 7 Videos starting on May 23. Each will be followed by an online Q&A Meetings. 
-* [Mar 30th Preview Video ](https://www.youtube.com/watch?v=9wrEgQoo6mc&feature=youtu.be).
+* [May 30th Preview Video ](https://www.youtube.com/watch?v=9wrEgQoo6mc&feature=youtu.be).
 * [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the May 30th - 10am(EST) Q&A  Live Meeting. 
 If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
 * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
