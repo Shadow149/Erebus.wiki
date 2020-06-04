@@ -10,12 +10,13 @@ Erebus is a rescue simulation competition environment designed for semi-experien
 
 ### Online Webinars and Q&A Meetings 
 There will be a series of 6 to 7 Videos starting on May 23. Each will be followed by an online Q&A Meetings. 
-* [May 30th Preview Video ](https://www.youtube.com/watch?v=9wrEgQoo6mc&feature=youtu.be).
-* [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the May 30th - 10am(EST) Q&A  Live Meeting. 
+* [June 6th Preview Video](https://www.youtube.com/watch?v=9wrEgQoo6mc).
+* [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the June 6th - 10am(EST) Q&A  Live Meeting. 
 If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
 * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
 * [Please go here](https://www.srbots.com/webots.html) for detailed schedule and topics for  future meetings.
 * Recordings from the past Q&A meetings:   
+  * May 30th Meeting Recording will be available shortly.
   * [May 27 Q&A Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s)
   * [May 23 Q&A Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be)
 
