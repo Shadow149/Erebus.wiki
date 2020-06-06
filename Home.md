@@ -1,14 +1,13 @@
 # Welcome to the Erebus wiki!
 Erebus is a rescue simulation competition environment designed for semi-experienced to highly experienced programmers. 
 
-## Getting started
-[Installation](https://github.com/Shadow149/Erebus/wiki/Installation)  
+It is built on the Webots, a robotic simulation platform designed for a professional use and has been widely used in industry, education and research. [Cyberbotics ](https://cyberbotics.com/) maintains Webots as its main product continuously since 1998.  Here is a link to [Webots official User Guide](https://cyberbotics.com/doc/guide/tutorial).
 
-[Programming a controller](https://github.com/Shadow149/Erebus/wiki/Programming-a-controller)  
-   
-[Abstraction layer (API)](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer) 
+From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-### Online Webinars and Q&A Meetings 
+# Getting started
+
+## Online Webinars and Q&A Meetings 
 There will be a series of 6 to 7 Videos starting on May 23. Each will be followed by an online Q&A Meetings. 
 * [June 6th Preview Video](https://www.youtube.com/watch?v=9wrEgQoo6mc).
 * [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the June 6th - 10am(EST) Q&A  Live Meeting. 
@@ -19,6 +18,13 @@ If you have trouble accessing the meeting, please [email me for assistance](mail
   * [May 30 Q&A Meeting Recording](https://youtu.be/cnjKYy-pf-Y).
   * [May 27 Q&A Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s).
   * [May 23 Q&A Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be).
+
+## More online tutorial:
+[Installation](https://github.com/Shadow149/Erebus/wiki/Installation)  
+
+[Programming a controller](https://github.com/Shadow149/Erebus/wiki/Programming-a-controller)  
+   
+[Abstraction layer (API)](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer) 
 
 
 ## Challenge Week 1
