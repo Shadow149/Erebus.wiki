@@ -16,9 +16,9 @@ If you have trouble accessing the meeting, please [email me for assistance](mail
 * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
 * [Please go here](https://www.srbots.com/webots.html) for detailed schedule and topics for  future meetings.
 * Recordings from the past Q&A meetings:   
-  * May 30th Meeting Recording will be available shortly.
-  * [May 27 Q&A Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s)
-  * [May 23 Q&A Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be)
+  * [May 30 Q&A Meeting Recording](https://youtu.be/cnjKYy-pf-Y).
+  * [May 27 Q&A Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s).
+  * [May 23 Q&A Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be).
 
 
 ## Challenge Week 1
