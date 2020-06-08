@@ -5,11 +5,10 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-# More Online Workshops with RobocupJunior
-## Workshops from June 23rd to 27th
+# Upcoming Online Workshops with RobocupJunior
+## Dates: June 23rd to 27th
 
-Detailed schedule will be available shortly. 
-
+[View the tentative detailed schedule. ](https://stormingrobots.com/pdf/rcj-2020-webots-workshop.pdf)
 [Please sign up here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
 
 # Getting started
