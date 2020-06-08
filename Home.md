@@ -9,6 +9,7 @@ From this site, you will obtain guides for learning include online meeting and t
 ## Dates: June 23rd to 27th
 
 [View the tentative detailed schedule. ](https://stormingrobots.com/pdf/rcj-2020-webots-workshop.pdf)
+
 [Please sign up here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
 
 # Getting started
