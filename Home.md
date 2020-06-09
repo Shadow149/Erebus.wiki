@@ -21,7 +21,7 @@ There will be a series of 6 to 7 Videos starting on May 23. Each will be followe
 * [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the June 6th - 10am(EST) Q&A  Live Meeting. 
 If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
 * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
-* [Please go here](https://www.srbots.com/webots.html) for detailed schedule and topics for  future meetings.
+* [Please go here](https://www.srbots.com/webots.html) for detailed schedule and topics for  future meetings, samples, etc.
 * Recordings from the past Q&A meetings:  
   * June 6th Meeting Recording will be available shortly. 
   * [May 30 Q&A Meeting Recording](https://youtu.be/cnjKYy-pf-Y).
