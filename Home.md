@@ -16,7 +16,9 @@ An online video tutorial will be available for each day.  Each day will be follo
 
 7:00pm (EST) (UTC-4) : 30 min Live Q&A or text-based (TBD)(C/C++)
 
-[Go here](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf) to view the detailed schedule.
+[Go here to detailed schedule in pdf format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf).
+
+[Go here to detailed schedule in html format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.html).
 
 [Please sign up here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
 
