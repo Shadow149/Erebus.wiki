@@ -13,6 +13,7 @@ An online video tutorial will be available for each day.  Each day will be follo
 
 ### **Time: **
 4:00 pm (UK) (UTC+1) : 10 min text-based Q&A. (Python)
+
 7:00pm (EST) (UTC-4) : 30 min Live Q&A or text-based (TBD)(C/C++)
 
 [Please sign up here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
