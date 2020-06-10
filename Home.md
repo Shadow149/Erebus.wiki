@@ -8,7 +8,12 @@ From this site, you will obtain guides for learning include online meeting and t
 # Upcoming Online Workshops with RobocupJunior
 ## Dates: June 23rd to 27th
 
-[View the tentative detailed schedule. ](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf)
+### **What:**
+An online video tutorial will be available for each day.  Each day will be followed by a mini-challenge, and mini-contest on June 27th.  More details on the content for each day will be released shortly. 
+
+### **Time: **
+4:00 pm (UK) (UTC+1) : 10 min text-based Q&A. (Python)
+7:00pm (EST) (UTC-4) : 30 min Live Q&A or text-based (TBD)(C/C++)
 
 [Please sign up here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
 
