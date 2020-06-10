@@ -14,7 +14,7 @@ An online video tutorial will be available for each day.  Each day will be follo
 ### **Time: **
 4:00 pm (UK) (UTC+1) : 10 min text-based Q&A. (Python)
 
-7:00pm (EST) (UTC-4) : 30 min Live Q&A or text-based (TBD)(C/C++)
+8:00pm (EST) (UTC-4) : 30 min Live Q&A or text-based (TBD)(C/C++)
 
 [Go here to detailed schedule in pdf format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf).
 
