@@ -12,15 +12,14 @@ From this site, you will obtain guides for learning include online meeting and t
 An online video tutorial will be available for each day.  Each day will be followed by a mini-challenge, and mini-contest on June 27th.  More details on the content for each day will be released shortly. 
 
 ### **Time: **
-4:00 pm (UK) (UTC+1) : 10 min text-based Q&A. (Python)
+- UTC- 3pm  | UK- 4pm : Live Q&A. (Python)
+- UTC- 12pm | EST- 8pm : Live Q&A. (C/C++)
 
-8:00pm (EST) (UTC-4) : 30 min Live Q&A or text-based (TBD)(C/C++)
+[Go here to view detailed schedule in pdf format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf).
 
-[Go here to detailed schedule in pdf format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf).
+[Go here to view detailed schedule in html format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.html).
 
-[Go here to detailed schedule in html format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.html).
-
-[Please sign up here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
+[Please sign up here for the workshop here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
 
 # Getting started
 
