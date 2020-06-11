@@ -19,7 +19,7 @@ An online video tutorial will be available for each day.  Each day will be follo
 
 [Go here to view detailed schedule in html format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.html).
 
-[Please sign up here for the workshop here.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
+[Sign up here for this June 23rd to 27th Workshop.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
 
 # Getting started
 
