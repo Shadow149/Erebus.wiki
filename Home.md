@@ -13,7 +13,7 @@ An online video tutorial will be available for each day.  Each day will be follo
 
 ### **Time: **
 - UTC- 3pm  | UK- 4pm : Live Q&A. (Python)
-- UTC- 12pm | EST- 8pm : Live Q&A. (C/C++)
+- UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
 
 [Go here to view detailed schedule in pdf format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf).
 
