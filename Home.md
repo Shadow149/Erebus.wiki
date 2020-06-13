@@ -6,41 +6,25 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-# Upcoming Online Workshops with RobocupJunior
-## Dates: June 23rd to 27th
+# Upcoming Online Workshops
+## A) with RobocupJunior - June 23rd to 27th
+> #### **What:**
+> An online video tutorial will be available for each day.  Each day will be followed by a mini-challenge, and mini-contest on June 27th.  More details on the content for each day will be released shortly. 
+> #### **Time: **
+> - UTC- 3pm  | UK- 4pm : Live Q&A. (Python)
+> - UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
+> #### [Go here to view detailed schedule in pdf format.](https://www.stormingrobots.com/prod/rcj/2020/rcj-jun23-27-workshops.pdf).
+> #### [Sign up here for this June 23rd to 27th Workshop.](https://forms.gle/7GG7TtBdK5dWogJg6)  
+---------------------
+## B) Online Webinars and Q&A Meetings from May 23 to June 20th.
+> * [Attend the next meeting on June 13th.](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) 
+> * * If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
+> * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
+> * [Please go here](https://www.srbots.com/webots.html) for detailed schedule, topics, samples, past meeting recordings,  etc.
 
-### **What:**
-An online video tutorial will be available for each day.  Each day will be followed by a mini-challenge, and mini-contest on June 27th.  More details on the content for each day will be released shortly. 
-
-### **Time: **
-- UTC- 3pm  | UK- 4pm : Live Q&A. (Python)
-- UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
-
-[Go here to view detailed schedule in pdf format.](https://www.stormingrobots.com/prod/rcj/2020/rcj-jun23-27-workshops.pdf).
-
-[Sign up here for this June 23rd to 27th Workshop.](https://forms.gle/7GG7TtBdK5dWogJg6)  
+***
 
 # Getting started
-
-## Online Webinars and Q&A Meetings from May 23 to June 20th.
-* ### [Attend the next meeting on June 13th.](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) )
-* [June 6th Preview Video](https://www.youtube.com/watch?v=9wrEgQoo6mc).
-If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
-* [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
-* [Please go here](https://www.srbots.com/webots.html) for detailed schedule and topics for  future meetings, samples, etc.
-* Recordings from the past Q&A meetings:  
-  * [June 6th Meeting Recording](https://www.youtube.com/watch?v=HiuCcFxEp9I). 
-  * [May 30th Meeting Recording](https://youtu.be/cnjKYy-pf-Y).
-  * [May 27th Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s).
-  * [May 23rd Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be).
-
-## More online tutorial:
-[Installation](https://github.com/Shadow149/Erebus/wiki/Installation)  
-
-[Programming a controller](https://github.com/Shadow149/Erebus/wiki/Programming-a-controller)  
-   
-[Abstraction layer (API)](https://github.com/Shadow149/Erebus/wiki/Abstraction-layer) 
-
 
 ## Challenge Week 1
 Two worlds are up for [testing](https://github.com/Shadow149/Erebus/releases/tag/v0.1.1-alpha-w1) as part of Challenge Week 1. Upload your scores to the discord if you would like.
