@@ -5,7 +5,7 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-# Upcoming Online Workshops with RobocupJunior
+**# Upcoming Online Workshops with RobocupJunior**
 ## Dates: June 23rd to 27th
 
 ### **What:**
@@ -15,17 +15,14 @@ An online video tutorial will be available for each day.  Each day will be follo
 - UTC- 3pm  | UK- 4pm : Live Q&A. (Python)
 - UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
 
-[Go here to view detailed schedule in pdf format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.pdf).
+[Go here to view detailed schedule in pdf format.](https://www.stormingrobots.com/prod/rcj/2020/rcj-jun23-27-workshops.pdf).
 
-[Go here to view detailed schedule in html format.](https://stormingrobots.com/prod/pdf/rcj-2020-webots-workshop.html).
-
-[Sign up here for this June 23rd to 27th Workshop.](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform)  
+[Sign up here for this June 23rd to 27th Workshop.](https://forms.gle/7GG7TtBdK5dWogJg6)  
 
 # Getting started
 
-## Online Webinars and Q&A Meetings 
-There will be a series of 6 to 7 Videos starting on May 23. Each will be followed by an online Q&A Meetings. 
-* next meeting is on June 13th. 
+## Online Webinars and Q&A Meetings from May 23 to June 20th.
+* **next meeting is on June 13th. **
 * [June 6th Preview Video](https://www.youtube.com/watch?v=9wrEgQoo6mc).
 * [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the June 6th - 10am(EST) Q&A  Live Meeting. 
 If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
