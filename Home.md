@@ -1,11 +1,12 @@
 # Welcome to the Erebus wiki!
+
 Erebus is a rescue simulation competition environment designed for semi-experienced to highly experienced programmers. 
 
 It is built on the Webots, a robotic simulation platform designed for a professional use and has been widely used in industry, education and research. [Cyberbotics ](https://cyberbotics.com/) maintains Webots as its main product continuously since 1998.  Here is a link to [Webots official User Guide](https://cyberbotics.com/doc/guide/tutorial).
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-**# Upcoming Online Workshops with RobocupJunior**
+# Upcoming Online Workshops with RobocupJunior
 ## Dates: June 23rd to 27th
 
 ### **What:**
@@ -22,17 +23,16 @@ An online video tutorial will be available for each day.  Each day will be follo
 # Getting started
 
 ## Online Webinars and Q&A Meetings from May 23 to June 20th.
-* **next meeting is on June 13th. **
+* ### [Attend the next meeting on June 13th.](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) )
 * [June 6th Preview Video](https://www.youtube.com/watch?v=9wrEgQoo6mc).
-* [Click here to attend](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) the June 6th - 10am(EST) Q&A  Live Meeting. 
 If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
 * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
 * [Please go here](https://www.srbots.com/webots.html) for detailed schedule and topics for  future meetings, samples, etc.
 * Recordings from the past Q&A meetings:  
-  * June 6th Meeting Recording will be available shortly. 
-  * [May 30 Q&A Meeting Recording](https://youtu.be/cnjKYy-pf-Y).
-  * [May 27 Q&A Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s).
-  * [May 23 Q&A Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be).
+  * [June 6th Meeting Recording](https://www.youtube.com/watch?v=HiuCcFxEp9I). 
+  * [May 30th Meeting Recording](https://youtu.be/cnjKYy-pf-Y).
+  * [May 27th Meeting Recording](https://www.youtube.com/watch?v=JsGkL5hSpTQ&t=16s).
+  * [May 23rd Meeting Recording](https://www.youtube.com/watch?v=gyAVOrX_IMk&feature=youtu.be).
 
 ## More online tutorial:
 [Installation](https://github.com/Shadow149/Erebus/wiki/Installation)  
