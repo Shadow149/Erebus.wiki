@@ -18,7 +18,7 @@ From this site, you will obtain guides for learning include online meeting and t
 > - UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
 
 ## B) Online Webinars and Q&A Meetings about Erebus from May 23 to June 20th
-> > * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
+> * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
 > * [Please go here](https://www.srbots.com/webots.html) for topics, samples, past meeting recordings,  etc.
 
 ***
