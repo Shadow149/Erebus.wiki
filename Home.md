@@ -9,7 +9,8 @@ From this site, you will obtain guides for learning include online meeting and t
 # Upcoming Online Workshops
 ## A) with RobocupJunior - June 23rd to 27th
 > #### **What:**
-> An online video tutorial will be available for each day.  Each day will be followed by a mini-challenge, and mini-contest on June 27th.  More details on the content for each day will be released shortly. 
+> Tutorial online seminars pertaining to the RobocupJunior Maze Simulation League . 
+> [click here ](https://github.com/Shadow149/RescueMaze/wiki) to obtain details.  
 > #### **Time: **
 > - UTC- 3pm  | UK- 4pm : Live Q&A. (Python)
 > - UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
