@@ -16,7 +16,6 @@ From this site, you will obtain guides for learning include online meeting and t
 > - UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
 
 ---------------------
-***
 
 ## B) Online Webinars and Q&A Meetings about Erebus from May 23 to June 20th
 > * [Attend the next meeting on June 20th.](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) 
