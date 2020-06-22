@@ -6,6 +6,8 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
+***
+
 # Upcoming Online Workshops
 ## A) with RobocupJunior - June 23rd to 27th
 > #### **What:**
