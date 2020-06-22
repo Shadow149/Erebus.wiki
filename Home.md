@@ -18,10 +18,8 @@ From this site, you will obtain guides for learning include online meeting and t
 > - UTC- 12am | EST- 8pm : Live Q&A. (C/C++)
 
 ## B) Online Webinars and Q&A Meetings about Erebus from May 23 to June 20th
-> * [Attend the next meeting on June 20th.](https://stormingrobots.zoom.us/j/98273225284?pwd=Wk1tRGduQlAvdFRqWXgwQUxqUGxIZz09) 
-> * * If you have trouble accessing the meeting, please [email me for assistance](mailto:office@stormingrobots.com?subject=[GitHub]%20Trouble%20in%20accessing%20the%20Robot%20Sim%20meeting).
-> * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
-> * [Please go here](https://www.srbots.com/webots.html) for detailed schedule, topics, samples, past meeting recordings,  etc.
+> > * [Sign up to receive notice from Robocupjunior](https://forms.gle/5vLhNFiUD55bRWNn8) regarding future plan on Robotic Simulation Sub-League.  **PLEASE do note: Only sign up if you are age 13 or above**. 
+> * [Please go here](https://www.srbots.com/webots.html) for topics, samples, past meeting recordings,  etc.
 
 ***
 
